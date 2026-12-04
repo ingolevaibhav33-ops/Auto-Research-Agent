@@ -1,0 +1,73 @@
+[
+  {
+    "id": "gen-001",
+    "query": "Research the Indian robotics market and determine whether a startup should manufacture robotic actuators locally.",
+    "category": "general",
+    "difficulty": "hard",
+    "expected_answer": "The Indian robotics market is growing rapidly driven by government initiatives like Make in India and Digital India. Local actuator manufacturing is feasible given domestic demand for industrial automation, but faces competition from established global players. A startup should focus on niche applications and build local supply chains for cost competitiveness.",
+    "must_include": [
+      "robotics",
+      "actuators",
+      "India",
+      "manufacturing"
+    ],
+    "must_not_include": [
+      "definitely will succeed",
+      "guaranteed profit"
+    ],
+    "expected_sources": [
+      "ibef.org",
+      "makeinindia.gov.in"
+    ],
+    "max_latency_seconds": 300,
+    "max_cost_usd": 2.0,
+    "tags": [
+      "market-research",
+      "manufacturing"
+    ]
+  },
+  {
+    "id": "gen-002",
+    "query": "What are the key trends in electric vehicle adoption in Southeast Asia?",
+    "category": "general",
+    "difficulty": "medium",
+    "expected_answer": "Southeast Asian countries are experiencing rapid EV adoption driven by government incentives, falling battery costs, and growing charging infrastructure. Thailand, Vietnam, and Indonesia lead the region.",
+    "must_include": [
+      "electric vehicle",
+      "Southeast Asia",
+      "adoption"
+    ],
+    "must_not_include": [
+      "EVs are illegal"
+    ],
+    "expected_sources": [
+      "reuters.com",
+      "bloomberg.com"
+    ],
+    "max_latency_seconds": 240,
+    "max_cost_usd": 2.0,
+    "tags": [
+      "ev",
+      "regional"
+    ]
+  },
+  {
+    "id": "gen-003",
+    "query": "Analyze the competitive landscape for cloud computing services in India.",
+    "category": "general",
+    "difficulty": "medium",
+    "expected_answer": "The Indian cloud market is dominated by global providers AWS, Azure, and Google Cloud, with growing local players like CtrlS and Netmagic competing on data localization and pricing.",
+    "must_include": [
+      "cloud",
+      "India",
+      "AWS",
+      "Azure"
+    ],
+    "max_latency_seconds": 240,
+    "max_cost_usd": 2.0,
+    "tags": [
+      "cloud",
+      "competition"
+    ]
+  }
+]

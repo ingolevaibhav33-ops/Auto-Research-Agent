@@ -1,0 +1,48 @@
+[
+  {
+    "id": "tool-001",
+    "query": "Search for recent news about semiconductor shortages and summarize the impact on automotive manufacturing.",
+    "category": "tool_use",
+    "difficulty": "medium",
+    "expected_answer": "Semiconductor shortages have significantly impacted automotive production, causing automakers to reduce output and prioritize high-margin vehicles.",
+    "must_include": [
+      "semiconductor",
+      "automotive",
+      "shortage"
+    ],
+    "expected_tools": [
+      "web_search",
+      "news_search"
+    ],
+    "expected_sources": [
+      "reuters.com"
+    ],
+    "max_latency_seconds": 180,
+    "max_cost_usd": 1.5,
+    "tags": [
+      "news",
+      "supply-chain"
+    ]
+  },
+  {
+    "id": "tool-002",
+    "query": "Research GitHub repositories related to RAG frameworks and compare their popularity.",
+    "category": "tool_use",
+    "difficulty": "medium",
+    "expected_answer": "Popular RAG frameworks on GitHub include LangChain, LlamaIndex, and Haystack, with varying star counts and community activity.",
+    "must_include": [
+      "RAG",
+      "GitHub",
+      "framework"
+    ],
+    "expected_tools": [
+      "github_search"
+    ],
+    "max_latency_seconds": 180,
+    "max_cost_usd": 1.5,
+    "tags": [
+      "github",
+      "rag"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "project_name": "Research Agent",
+  "project_type": "python",
+  "default_branch": "main",
+  "skills": [
+    "setup-dev-environment",
+    "run-research-session",
+    "run-evaluation",
+    "manage-database",
+    "manage-mcp-servers",
+    "run-tests"
+  ],
+  "environment": {
+    "python_version": "3.10",
+    "package_manager": "pip",
+    "database": "postgresql",
+    "cache": "redis",
+    "vector_db": "pinecone",
+    "graph_db": "neo4j"
+  },
+  "verification": {
+    "test_command": "pytest tests/",
+    "lint_command": "pylint agents/ tools/ api/",
+    "type_check_command": "mypy agents/ tools/ api/",
+    "build_command": "docker build -t research-agent ."
+  },
+  "rules_file": "AGENTS.md",
+  "architecture_file": "Architecture.md"
+}

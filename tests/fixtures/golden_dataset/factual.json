@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fact-001",
+    "query": "What is the current population of Japan?",
+    "category": "factual",
+    "difficulty": "easy",
+    "expected_answer": "Japan's population is approximately 123-125 million people, making it the world's 11th most populous country.",
+    "must_include": [
+      "million",
+      "Japan"
+    ],
+    "must_not_include": [
+      "Japan has 500 million people"
+    ],
+    "expected_sources": [
+      "worldbank.org",
+      "britannica.com"
+    ],
+    "max_latency_seconds": 120,
+    "max_cost_usd": 1.0,
+    "tags": [
+      "demographics",
+      "factual"
+    ]
+  },
+  {
+    "id": "fact-002",
+    "query": "Who is the current CEO of Tesla?",
+    "category": "factual",
+    "difficulty": "easy",
+    "expected_answer": "Elon Musk is the CEO of Tesla.",
+    "must_include": [
+      "Elon Musk",
+      "Tesla"
+    ],
+    "must_not_include": [
+      "Jeff Bezos is the CEO of Tesla"
+    ],
+    "max_latency_seconds": 120,
+    "max_cost_usd": 1.0,
+    "tags": [
+      "leadership",
+      "factual"
+    ]
+  },
+  {
+    "id": "fact-003",
+    "query": "What year was the first iPhone released?",
+    "category": "factual",
+    "difficulty": "easy",
+    "expected_answer": "The first iPhone was released in 2007.",
+    "must_include": [
+      "2007",
+      "iPhone"
+    ],
+    "must_not_include": [
+      "1999"
+    ],
+    "max_latency_seconds": 120,
+    "max_cost_usd": 1.0,
+    "tags": [
+      "history",
+      "factual"
+    ]
+  }
+]
